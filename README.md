@@ -1,36 +1,158 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Web Edu - Estudio Legal
 
-## Getting Started
+Sitio web profesional para estudio jurídico especializado en reclamos de cobertura para cirugías maxilofaciales, ortognáticas y mentoplastia contra obras sociales y prepagas en Buenos Aires.
 
-First, run the development server:
+## 🚀 Tecnologías
 
+- **Next.js 16** con App Router
+- **React 19**
+- **TypeScript**
+- **Tailwind CSS 4**
+- **Framer Motion** para animaciones
+- **Lucide React** para iconos
+
+## 📋 Características
+
+### Páginas implementadas:
+- ✅ **Inicio** - Landing principal con todas las secciones
+- ✅ **Servicios** - Detalle de servicios legales especializados
+- ✅ **Blog** - Listado de artículos educativos
+- ✅ **Blog/[slug]** - Artículos individuales
+- ✅ **Contacto** - Formulario de contacto completo
+- ✅ **Gracias** - Página de confirmación post-envío
+- ✅ **Aviso Legal** - Información legal
+- ✅ **Política de Privacidad** - GDPR/Ley 25.326 compliant
+
+### Componentes transversales:
+- ✅ Header con navegación responsive
+- ✅ Footer completo con links y datos
+- ✅ Botón flotante de WhatsApp
+- ✅ Animaciones suaves con scroll
+
+### SEO:
+- ✅ Metadatos optimizados por página
+- ✅ URLs limpias y semánticas
+- ✅ Estructura H1-H6 correcta
+- ✅ Mobile-first responsive design
+
+## 🛠️ Instalación y uso
+
+### Instalar dependencias:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Ejecutar en desarrollo:
+```bash
+npm run dev
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+La aplicación estará disponible en [http://localhost:3000](http://localhost:3000)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Build para producción:
+```bash
+npm run build
+npm start
+```
 
-## Learn More
+## 📝 Personalización
 
-To learn more about Next.js, take a look at the following resources:
+### Datos a actualizar:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. **Información del estudio** en:
+   - `/components/Header.tsx` - Logo y nombre
+   - `/components/Footer.tsx` - Datos de contacto, matrícula
+   - `/app/page.tsx` - Nombre del abogado y experiencia
+   - `/app/aviso-legal/page.tsx` - Información legal completa
+   - `/app/politica-privacidad/page.tsx` - Datos del responsable
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+2. **Datos de contacto**:
+   - `/components/WhatsAppButton.tsx` - Número de WhatsApp
+   - `/components/Footer.tsx` - Email, teléfono, dirección
+   - `/app/contacto/page.tsx` - Todos los datos de contacto
 
-## Deploy on Vercel
+3. **Imágenes**:
+   - Agregar imágenes en `/public/`
+   - Reemplazar placeholder del abogado en página de inicio
+   - Agregar imágenes para artículos del blog
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+4. **Integración de formulario**:
+   - En `/app/contacto/page.tsx` agregar integración con servicio de email (Resend, SendGrid, etc.)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+5. **Google Maps**:
+   - En `/app/contacto/page.tsx` reemplazar placeholder con iframe de Google Maps
+
+## 🎨 Paleta de colores
+
+- **Primario**: Azul profundo (#1e3a8a - blue-900)
+- **Secundario**: Azul (#3b82f6 - blue-500)
+- **Acento**: Ámbar (#f59e0b - amber-500)
+- **Fondo**: Blanco y grises claros
+
+## 📱 Responsive Design
+
+El sitio está optimizado para:
+- 📱 Mobile (320px - 768px)
+- 📱 Tablet (768px - 1024px)
+- 💻 Desktop (1024px+)
+
+## 🔧 Scripts disponibles
+
+- `npm run dev` - Desarrollo
+- `npm run build` - Build producción
+- `npm start` - Servidor producción
+- `npm run lint` - Verificar código
+
+## 📄 Estructura del proyecto
+
+```
+web-edu/
+├── app/
+│   ├── page.tsx              # Página de inicio
+│   ├── layout.tsx            # Layout principal
+│   ├── globals.css           # Estilos globales
+│   ├── servicios/
+│   │   └── page.tsx
+│   ├── blog/
+│   │   ├── page.tsx
+│   │   └── [slug]/
+│   │       └── page.tsx
+│   ├── contacto/
+│   │   └── page.tsx
+│   ├── gracias/
+│   │   └── page.tsx
+│   ├── aviso-legal/
+│   │   └── page.tsx
+│   └── politica-privacidad/
+│       └── page.tsx
+├── components/
+│   ├── Header.tsx
+│   ├── Footer.tsx
+│   ├── WhatsAppButton.tsx
+│   └── FadeIn.tsx
+├── lib/
+│   └── metadata.ts
+├── public/                   # Imágenes y assets estáticos
+└── package.json
+```
+
+## 🚀 Próximos pasos recomendados
+
+1. ✅ Agregar imágenes profesionales
+2. ✅ Configurar servicio de envío de emails
+3. ✅ Integrar Google Maps con ubicación real
+4. ✅ Agregar Google Analytics o similar
+5. ✅ Configurar dominio personalizado
+6. ✅ Implementar más artículos del blog
+7. ✅ Agregar testimonios reales de clientes
+
+## 📞 Soporte
+
+Para cualquier consulta sobre el código o personalización, revisar la documentación de:
+- [Next.js](https://nextjs.org/docs)
+- [Tailwind CSS](https://tailwindcss.com/docs)
+- [Framer Motion](https://www.framer.com/motion/)
+
+---
+
+**Desarrollado con Next.js 16 + TypeScript + Tailwind CSS**

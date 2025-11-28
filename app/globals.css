@@ -1,26 +1,83 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --color-primary: #0f172a; /* azul pizarra profundo */
+  --color-secondary: #1f2937; /* gris grafito */
+  --color-accent: #c5a572; /* dorado discreto para detalles elegantes */
+  --color-light: #f8f7f4; /* marfil suave */
+  --shadow-soft: 0 20px 45px rgba(15, 23, 42, 0.08);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(180deg, #fbfbfb 0%, #ffffff 55%, #f4f6fb 100%);
+  color: var(--color-secondary);
+  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-cormorant), 'Times New Roman', serif;
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: 0.01em;
+  color: var(--color-primary);
+}
+
+p {
+  color: rgba(15, 23, 42, 0.86);
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.3em;
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+.card-legal {
+  border-radius: 1.5rem;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: var(--shadow-soft);
+  backdrop-filter: blur(10px);
+  padding: clamp(1.5rem, 4vw, 2rem);
+}
+
+.font-display {
+  font-family: var(--font-cormorant), 'Times New Roman', serif;
+}
+
+.hero-heading {
+  color: #ffffff !important;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+}
+
+.container {
+  max-width: 1200px;
 }
